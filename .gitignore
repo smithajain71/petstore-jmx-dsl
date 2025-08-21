@@ -1,0 +1,21 @@
+# IntelliJ / IDEA
+.idea/
+*.iml
+
+# Build outputs
+target/
+out/
+
+# Generated artifacts & reports
+generated/
+results/
+**/generated/**
+**/results/**
+
+# Logs
+*.log
+jmeter.log
+
+# OS cruft
+.DS_Store
+Thumbs.db
